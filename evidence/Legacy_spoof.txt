@@ -1,0 +1,138 @@
+
+Cisco Packet Tracer PC Command Line 1.0
+C:\>
+
+C:\>
+C:\>ipconfig /renew
+DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>
+   IP Address......................: 10.89.29.101
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: 10.89.29.1
+   DNS Server......................: 0.0.0.0
+
+C:\>
+   IP Address......................: 10.89.29.101
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: 10.89.29.1
+   DNS Server......................: 0.0.0.0
+
+C:\>ipconfig /renew
+
+   IP Address......................: 10.89.29.101
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: 10.89.29.1
+   DNS Server......................: 0.0.0.0
+
+C:\>ipconfig /all
+
+Bluetooth Connection:(default port)
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 0002.1706.8AB2
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+   DHCP Servers....................: 0.0.0.0
+   DHCPv6 IAID.....................: 
+   DHCPv6 Client DUID..............: 00-01-00-01-B7-53-0C-58-00-D0-BC-92-C2-21
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+Wireless0 Connection:
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 00D0.BC92.C221
+   Link-local IPv6 Address.........: FE80::2D0:BCFF:FE92:C221
+   IPv6 Address....................: ::
+   IPv4 Address....................: 10.89.29.101
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: ::
+                                     10.89.29.1
+   DHCP Servers....................: 10.89.29.1
+   DHCPv6 IAID.....................: 932061575
+   DHCPv6 Client DUID..............: 00-01-00-01-B7-53-0C-58-00-D0-BC-92-C2-21
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+
+C:\>
+   IP Address......................: 10.89.29.101
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: 10.89.29.1
+   DNS Server......................: 0.0.0.0
+
+C:\>
+   IP Address......................: 10.89.29.101
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: 10.89.29.1
+   DNS Server......................: 0.0.0.0
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>DHCP request failed. 
+
+C:\>
+C:\>
+C:\>ipconfig /renew
+DHCP request failed. 
+
+C:\>ipconfig /all
+
+Bluetooth Connection:(default port)
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 0002.1706.8AB2
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+   DHCP Servers....................: 0.0.0.0
+   DHCPv6 IAID.....................: 
+   DHCPv6 Client DUID..............: 00-01-00-01-B7-53-0C-58-00-D0-BC-92-C2-33
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+Wireless0 Connection:
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 00D0.BC92.C233
+   Link-local IPv6 Address.........: FE80::2D0:BCFF:FE92:C233
+   IPv6 Address....................: ::
+   Autoconfiguration IP Address....: 169.254.194.54
+   Subnet Mask.....................: 255.255.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+   DHCP Servers....................: 10.89.29.1
+   DHCPv6 IAID.....................: 932061575
+   DHCPv6 Client DUID..............: 00-01-00-01-B7-53-0C-58-00-D0-BC-92-C2-33
+   DNS Servers.....................: ::
+                                     0.0.0.0

@@ -1,0 +1,93 @@
+C:\>ipconfig /renew
+
+   IP Address......................: 10.89.30.100
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: 10.89.30.1
+   DNS Server......................: 0.0.0.0
+
+C:\>ipconfig /all
+
+Wireless0 Connection:(default port)
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 0001.6342.E472
+   Link-local IPv6 Address.........: FE80::201:63FF:FE42:E472
+   IPv6 Address....................: ::
+   IPv4 Address....................: 10.89.30.100
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: ::
+                                     10.89.30.1
+   DHCP Servers....................: 10.89.30.1
+   DHCPv6 IAID.....................: 1637152795
+   DHCPv6 Client DUID..............: 00-01-00-01-1E-75-AE-12-00-01-63-42-E4-72
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+Bluetooth Connection:
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 0005.5E83.6E79
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+   DHCP Servers....................: 0.0.0.0
+   DHCPv6 IAID.....................: 1637152795
+   DHCPv6 Client DUID..............: 00-01-00-01-1E-75-AE-12-00-01-63-42-E4-72
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+
+C:\>
+C:\>ping 203.0.113.56
+
+Pinging 203.0.113.56 with 32 bytes of data:
+
+Request timed out.
+Reply from 203.0.113.56: bytes=32 time=20ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=17ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=23ms TTL=127
+
+Ping statistics for 203.0.113.56:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 17ms, Maximum = 23ms, Average = 20ms
+
+C:\>ping 10.89.28.1
+
+Pinging 10.89.28.1 with 32 bytes of data:
+
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 10.89.28.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+
+C:\>ping 10.89.28.1
+
+Pinging 10.89.28.1 with 32 bytes of data:
+
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 10.89.28.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\>ping 10.89.28.10
+
+Pinging 10.89.28.10 with 32 bytes of data:
+
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 10.89.28.10:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),

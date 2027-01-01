@@ -1,0 +1,62 @@
+C:\>ipconfig /all
+
+Wireless0 Connection:(default port)
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 000A.415D.0973
+   Link-local IPv6 Address.........: FE80::20A:41FF:FE5D:973
+   IPv6 Address....................: ::
+   IPv4 Address....................: 10.89.28.102
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: ::
+                                     10.89.28.1
+   DHCP Servers....................: 10.89.28.1
+   DHCPv6 IAID.....................: 210057082
+   DHCPv6 Client DUID..............: 00-01-00-01-09-3A-83-CA-00-0A-41-5D-09-73
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+Bluetooth Connection:
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 0030.F228.B120
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+   DHCP Servers....................: 0.0.0.0
+   DHCPv6 IAID.....................: 210057082
+   DHCPv6 Client DUID..............: 00-01-00-01-09-3A-83-CA-00-0A-41-5D-09-73
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+
+C:\>
+C:\>ping 203.0.113.56
+
+Pinging 203.0.113.56 with 32 bytes of data:
+
+Reply from 203.0.113.56: bytes=32 time=54ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=14ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=24ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=27ms TTL=127
+
+Ping statistics for 203.0.113.56:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 14ms, Maximum = 54ms, Average = 29ms
+
+C:\>tracert 203.0.113.56
+
+Tracing route to 203.0.113.56 over a maximum of 30 hops: 
+
+  1   18 ms     18 ms     14 ms     10.89.28.1
+  2   10 ms     7 ms      17 ms     203.0.113.56
+
+Trace complete.
+
+C:\>arp -a
+  Internet Address      Physical Address      Type
+  10.89.28.1            0001.c7a5.83e2        dynamic

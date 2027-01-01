@@ -1,0 +1,63 @@
+C:\>ipconfig /all
+
+Wireless0 Connection:(default port)
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 00D0.5888.85B2
+   Link-local IPv6 Address.........: FE80::2D0:58FF:FE88:85B2
+   IPv6 Address....................: ::
+   IPv4 Address....................: 10.89.31.100
+   Subnet Mask.....................: 255.255.255.0
+   Default Gateway.................: ::
+                                     10.89.31.1
+   DHCP Servers....................: 10.89.31.1
+   DHCPv6 IAID.....................: 361492315
+   DHCPv6 Client DUID..............: 00-01-00-01-31-08-5E-4E-00-D0-58-88-85-B2
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+Bluetooth Connection:
+
+   Connection-specific DNS Suffix..: 
+   Physical Address................: 00D0.58C4.4E53
+   Link-local IPv6 Address.........: ::
+   IPv6 Address....................: ::
+   IPv4 Address....................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: ::
+                                     0.0.0.0
+   DHCP Servers....................: 0.0.0.0
+   DHCPv6 IAID.....................: 361492315
+   DHCPv6 Client DUID..............: 00-01-00-01-31-08-5E-4E-00-D0-58-88-85-B2
+   DNS Servers.....................: ::
+                                     0.0.0.0
+
+
+C:\>
+C:\>ping 203.0.113.56
+
+Pinging 203.0.113.56 with 32 bytes of data:
+
+Request timed out.
+Reply from 203.0.113.56: bytes=32 time=20ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=25ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=12ms TTL=127
+
+Ping statistics for 203.0.113.56:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 12ms, Maximum = 25ms, Average = 19ms
+
+C:\>ping 203.0.113.56
+
+Pinging 203.0.113.56 with 32 bytes of data:
+
+Reply from 203.0.113.56: bytes=32 time=29ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=16ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=21ms TTL=127
+Reply from 203.0.113.56: bytes=32 time=27ms TTL=127
+
+Ping statistics for 203.0.113.56:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 16ms, Maximum = 29ms, Average = 23ms

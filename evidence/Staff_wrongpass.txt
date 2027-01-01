@@ -1,0 +1,12 @@
+Cisco Packet Tracer PC Command Line 1.0
+C:\>ipconfig /release
+
+   IP Address......................: 0.0.0.0
+   Subnet Mask.....................: 0.0.0.0
+   Default Gateway.................: 0.0.0.0
+   DNS Server......................: 0.0.0.0
+
+C:\>ipconfig /renew
+DHCP request failed. 
+
+C:\>
